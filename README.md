@@ -1,8 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A0F0A,45:3E2723,100:1A0F0A&height=210&section=header&text=Muhammad%20Usman%20Siddiqui&fontSize=38&fontColor=F4ECD8&fontAlignY=34&animation=fadeIn&desc=Charting%20AI-Native%20Products%20%C2%B7%20Cinephile%20%C2%B7%20Full-Stack%20Explorer&descAlign=50&descSize=15&descAlignY=56" width="100%"/>
+<img src="assets/banner.png" alt="Sic Parvis Magna — greatness from small beginnings" width="100%"/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com/?font=IM+Fell+English&size=21&pause=1000&color=B08D57&center=true&vCenter=true&width=800&lines=Directing+my+own+career%2C+one+commit+at+a+time;Currently+charting%3A+AI-native+products+at+10Pearls;Cinephile.+Cricket+fan.+Full-stack+explorer.;Sic+Parvis+Magna+%E2%80%94+greatness+from+small+beginnings" alt="Typing SVG"/></a>
+# Muhammad Usman Siddiqui
+
+**Charting AI-Native Products · Cinephile · Full-Stack Explorer**
+
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com/?font=IM+Fell+English&size=21&pause=1000&color=B08D57&center=true&vCenter=true&width=800&lines=Directing+my+own+career%2C+one+commit+at+a+time;Currently+charting%3A+AI-native+products+at+10Pearls;Cinephile.+Cricket+fan.+Full-stack+explorer." alt="Typing SVG"/></a>
 
 <img src="https://komarev.com/ghpvc/?username=usmannsiddiqui&label=Charted%20Views&color=8B6B47&style=flat" alt="Profile views"/>
 <a href="https://www.linkedin.com/in/muhammad-siddiquii/"><img src="https://img.shields.io/badge/LinkedIn-Connect-3E2723?style=flat&logo=linkedin&logoColor=F4ECD8&labelColor=1A0F0A" alt="LinkedIn"/></a>
